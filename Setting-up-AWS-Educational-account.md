@@ -8,4 +8,4 @@ AWS stands for Amazon Web Services. It is a secure cloud services platform, offe
 * Choose **Sign In to the Console** and login with your password.
 
 Your screen should look something like this. 
-![](https://drive.google.com/open?id=0B2tprR-5pBBeNkpYZ0NXeDVYRVU)
+![](https://drive.google.com/file/d/0B2tprR-5pBBeNkpYZ0NXeDVYRVU/view?usp=sharing)
