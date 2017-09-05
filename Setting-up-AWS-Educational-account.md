@@ -8,14 +8,14 @@ AWS stands for Amazon Web Services. It is a secure cloud services platform, offe
 * Choose **Sign In to the Console** and login with your password.
 
 Your screen should look something like this. 
-![](https://lh4.googleusercontent.com/gX8jMgkQwHMKWpLY9Xgcn-rgSwzq6rX6JWeOmUUtE5r56rXI0ODni3FFpQcpIDm56h92aMc70bLZzk8=w1920-h918-rw)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/pic1.PNG)
 
 * Now we need to find out what your Account Id is. Click on your name, followed by **My Account** and copy the Account Id under **Account Settings**.
 
 ## Signing up for an AWS Educate Account
 * Access the [AWS Educate Website](https://aws.amazon.com/education/awseducate/).
 * Choose **Apply for AWS Education for Students**
-![](https://lh5.googleusercontent.com/wQgz48QhONRZ4ZvQd-TNnj3pwNb-7e8Q8h87gJOaLYdII9_rtYIF4AEmrZMTjP3xZW_t75xOnhQo6kc=w1920-h918-rw)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/pic2.PNG)
 * Check the student option and click Next. You should see this form.
 ![](https://camo.githubusercontent.com/0270b9db8b403bce8d25add34d788c81989e0835/687474703a2f2f692e696d6775722e636f6d2f4b4865784152772e706e67)
 * Check **Enter an AWS Account ID** and paste the account id you copied previously.
@@ -29,7 +29,7 @@ Your screen should look something like this.
 * Again, click on your name and then My Account, after signing in to the Console.
 * On the left navigational bar, click on Credits to redeem your promo code.
 * After applying the promo code, your page should look like this.
-![](https://lh4.googleusercontent.com/VUTqGpwDbvK9UvFv9OmZDoCN4IaarLtwn2HQr6EyhHCACFFfbfJ7As5UckIqBGs3r-6XJ8lkNsOT5ns=w1920-h918-rw)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/pic3.PNG)
 
 ## Creating a billing alarm
 Since your personal credit card is attached to the AWS account. It is a good idea to set a billing alarm to alert you if exceed the limits of the free tier.
