@@ -32,7 +32,7 @@ Your screen should look something like this.
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/pic3.PNG)
 
 ## Creating a billing alarm
-Since your personal credit card is attached to the AWS account. It is a good idea to set a billing alarm to alert you if exceed the limits of the free tier.
+Since your personal credit card is attached to the AWS account, you should set a billing alarm to alert you if exceed the limits of the free tier.
 
 Follow this [AWS User Guide](http://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-alarms.html) to create a Billing Alarm.
 
