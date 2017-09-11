@@ -4,7 +4,7 @@ Lucidchart is a web-based diagramming software which allows users to collaborate
 ## Signing up for a Lucidchart account
 Visit [Lucidcharts](https://www.lucidchart.com/pages/usecase/education) and click on **SIGN UP FREE** on the right of the navigation bar.
 
-You want to make sure you choose the FREE ACCOUNT option directly under the price plans. 
+You want to make sure you choose the **FREE ACCOUNT** option directly under the price plans. 
 ![](https://camo.githubusercontent.com/ac198c19f668930884dd407cefeac77aa95e4c08/687474703a2f2f692e696d6775722e636f6d2f6a5868687876592e706e67)
 
 ## Requesting an Educational Account
