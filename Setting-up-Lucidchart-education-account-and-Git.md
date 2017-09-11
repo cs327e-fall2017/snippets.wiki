@@ -25,3 +25,5 @@ Download an appropriate version of [Git](https://git-scm.com/downloads) for your
 
 ## Git basics
 Check out this awesome [guide](http://rogerdudler.github.io/git-guide/). Credits to Roger Dudler.
+
+Credits to [wolfier](https://github.com/wolfier)
