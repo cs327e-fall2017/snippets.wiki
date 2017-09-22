@@ -8,7 +8,7 @@ Find your console link by going to the IAM service in the AWS console. Your user
 
 # Stache Entry
 
-Click new entry.
+Go to [stache.utexas.edu](http://stache.utexas.edu) and login with your UT credentials. Click new entry.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/stacheside.png)
 
