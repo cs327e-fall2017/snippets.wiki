@@ -90,11 +90,11 @@ It should look something like **pgrds.cey4jsjawtxm.us-west-2.rds.amazonaws.com**
 * For Mac OSX,
 <pre>
 > psql \
-   --host=<DB instance endpoint> \
-   --port=<port> \
-   --username=<master user name> \
+   --host= <DB instance endpoint> \
+   --port= <port> \
+   --username= <master user name> \
    --password \
-   --dbname=<database name>
+   --dbname= <database name>
 </pre>
 You should see something like this:
 ![](https://camo.githubusercontent.com/9a473bb31e224f938d2fd7ac947fec86abecff17/687474703a2f2f692e696d6775722e636f6d2f7a3932535544432e706e67)
