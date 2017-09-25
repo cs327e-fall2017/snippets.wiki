@@ -72,7 +72,7 @@ It should look something like **pgrds.cey4jsjawtxm.us-west-2.rds.amazonaws.com**
 
 
 ## Update Security Settings
-* Click on Instances in [RDS console]{https://us-west-2.console.aws.amazon.com/rds/home}
+* Click on Instances in [RDS console](https://us-west-2.console.aws.amazon.com/rds/home)
 * The status of your PostgreSQL engine should be **creating**
 * Please wait a few minutes for the status to change to **available**
 * Go to the [EC2 console](https://us-west-2.console.aws.amazon.com/ec2/v2/home)
@@ -113,7 +113,7 @@ You should see something like this:
 3. Port, which should be 5432
 4. Username, which should be master
 5. Password, which you will enter but it will not display
-![]{https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS9.PNG?raw=true}
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS9.PNG?raw=true)
 
 Once you have entered those details correctly and given that you have adjusted the security group, you should be able to log in.
 
