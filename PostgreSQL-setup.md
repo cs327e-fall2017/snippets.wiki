@@ -17,10 +17,9 @@ Hi, this wiki contains information on how to setup a Postgres client on your lap
 * Install PostgreSQL
 <pre> > brew install postgresql </pre>
 
-* Type <pre> psql -V </pre> to confirm that you have PostgreSQL installed.
+* Type this to confirm that you have PostgreSQL installed. <pre> psql -V </pre>
 
 You should see something like
-
 <pre>
 > psql -V
 > psql (PostgreSQL) 9.5.4
