@@ -1,10 +1,10 @@
 Hi, this wiki contains information on how to setup a Postgres client on your laptop(Windows and OSX) and connect to an RDS instance.
 
 # What is PostgreSQL and pgAdmin
-**PostgreSQL** is a powerful, open source object-relational database system and **pgAdmin** is a management tool for PostgreSQL.
+**PostgreSQL** is a powerful, open source object-relational database system and **psql** is a management tool for PostgreSQL.
 
 ## Installing pgadmin
-* Go to pgAdmin's [Download](https://www.postgresql.org/download/) page and choose the respective operating system on your machine
+* Go to psql's [Download](https://www.postgresql.org/download/) page and choose the respective operating system on your machine
 * Again, choose your respective operating system and follow their instruction
 * If you have issues with the installer from **EnterpriseDB**, try again later. **DO NOT** use the Graphical installer by BigSQL.
 
