@@ -1,6 +1,6 @@
-Hi, this wiki contains information on how to setup a Postgres client on your laptop(Windows and OSX) and connect to an RDS instance.
+Hi, this wiki contains information on how to setup a Postgres client on your laptop (Windows and OSX) and connect to an RDS instance.
 
-# What is PostgreSQL and pgAdmin
+# What is PostgreSQL and psql
 **PostgreSQL** is a powerful, open source object-relational database system and **psql** is a management tool for PostgreSQL.
 
 ## Installing psql
