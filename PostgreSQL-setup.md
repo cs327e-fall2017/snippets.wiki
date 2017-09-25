@@ -18,7 +18,9 @@ Hi, this wiki contains information on how to setup a Postgres client on your lap
 <pre> > brew install postgresql </pre>
 
 * Type <pre> psql -V </pre> to confirm that you have PostgreSQL installed.
+
 You should see something like
+
 <pre>
 > psql -V
 > psql (PostgreSQL) 9.5.4
@@ -51,6 +53,7 @@ Amazon Relational Database Service (Amazon RDS) is a web service that makes it e
 
 ## Update Stache
 **@Sean , please fill verify this**
+
 Log in to your [Stache]{https://stache.security.utexas.edu/} and update the secret to include your RDS endpoint, master username and password.
 
 Your stache entry should now look like this
