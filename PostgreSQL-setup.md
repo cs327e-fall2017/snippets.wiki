@@ -41,4 +41,10 @@ Amazon Relational Database Service (Amazon RDS) is a web service that makes it e
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS1.PNG?raw=true)
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS2.PNG?raw=true)
 
+* Again, fill out the Advanced Details like below and choose **Launch DB Instance** 
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS3.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS4.PNG?raw=true)
+
+* You should end up here
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS5.PNG?raw=true)
 
