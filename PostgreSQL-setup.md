@@ -9,20 +9,20 @@ Hi, this wiki contains information on how to setup a Postgres client on your lap
 * If you have issues with the installer from **EnterpriseDB**, try again later. **DO NOT** use the Graphical installer by BigSQL.
 
 * For Mac, install [Homebrew](https://brew.sh/) by coping the below line into your terminal.
-<pre> > /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" </pre>
+<pre> /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" </pre>
 
 * Update Homebrew
-<pre> > brew update </pre>
+<pre> brew update </pre>
 
 * Install PostgreSQL
-<pre> > brew install postgresql </pre>
+<pre> brew install postgresql </pre>
 
 * Type this to confirm that you have PostgreSQL installed. <pre> psql -V </pre>
 
 You should see something like
 <pre>
-> psql -V
-> psql (PostgreSQL) 9.5.4
+psql -V
+psql (PostgreSQL) 9.5.4
 </pre>
 
 # What is RDS?
