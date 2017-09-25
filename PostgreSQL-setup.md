@@ -51,7 +51,6 @@ Amazon Relational Database Service (Amazon RDS) is a web service that makes it e
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS6.PNG?raw=true)
 
 ## Update Stache
-**@Sean , please fill verify this**
 
 Log in to your [Stache](https://stache.security.utexas.edu/) and update the secret to include your RDS endpoint, master username and password.
 
