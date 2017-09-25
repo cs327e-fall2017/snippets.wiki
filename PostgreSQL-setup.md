@@ -87,14 +87,14 @@ It should look something like **pgrds.cey4jsjawtxm.us-west-2.rds.amazonaws.com**
 
 ## Connect to RDS
 * Now that we have setup the PostgreSQL instance, we can connect to the database on your terminal.
-* For Mac OSX,
+* For Mac OSX, fill in the details for your instance. An example is given below:
 <pre>
 > psql \
-   --host= <DB instance endpoint> \
-   --port= <port> \
-   --username= <master user name> \
+   --host= pgrds.cngcxoxx9c37.us-west-2.rds.amazonaws.com \
+   --port= 5432 \
+   --username= master \
    --password \
-   --dbname= <database name>
+   --dbname= imdb
 </pre>
 You should see something like this:
 ![](https://camo.githubusercontent.com/9a473bb31e224f938d2fd7ac947fec86abecff17/687474703a2f2f692e696d6775722e636f6d2f7a3932535544432e706e67)
