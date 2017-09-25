@@ -4,11 +4,11 @@ Hi, this wiki contains information on how to setup a Postgres client on your lap
 **PostgreSQL** is a powerful, open source object-relational database system and **pgAdmin** is a management tool for PostgreSQL.
 
 ## Installing pgadmin
-* Go to pgAdmin's [Download]{https://www.postgresql.org/download/} page and choose the respective operating system on your machine
+* Go to pgAdmin's [Download](https://www.postgresql.org/download/) page and choose the respective operating system on your machine
 * Again, choose your respective operating system and follow their instruction
 * If you have issues with the installer from **EnterpriseDB**, try again later. **DO NOT** use the Graphical installer by BigSQL.
 
-* For Mac, install [Homebrew]{https://brew.sh/} by coping the below line into your terminal.
+* For Mac, install [Homebrew](https://brew.sh/) by coping the below line into your terminal.
 <pre> > /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" </pre>
 
 * Update Homebrew
@@ -29,7 +29,7 @@ You should see something like
 Amazon Relational Database Service (Amazon RDS) is a web service that makes it easier to set up, operate, and scale a relational database in the cloud. It provides cost-efficient, resizeable capacity for an industry-standard relational database and manages common database administration tasks.
 
 ## Create an RDS instance
-* Login to your [AWS Management Console]{console.aws.amazon.com}
+* Login to your [AWS Management Console](console.aws.amazon.com)
 * Click on Services and search for RDS
 ![](https://camo.githubusercontent.com/8d24ea2287985843282ba5f066d66854752535d3/687474703a2f2f692e696d6775722e636f6d2f356538366f57412e706e67)
 
@@ -53,7 +53,7 @@ Amazon Relational Database Service (Amazon RDS) is a web service that makes it e
 ## Update Stache
 **@Sean , please fill verify this**
 
-Log in to your [Stache]{https://stache.security.utexas.edu/} and update the secret to include your RDS endpoint, master username and password.
+Log in to your [Stache](https://stache.security.utexas.edu/) and update the secret to include your RDS endpoint, master username and password.
 
 Your stache entry should now look like this
 
@@ -75,7 +75,7 @@ It should look something like **pgrds.cey4jsjawtxm.us-west-2.rds.amazonaws.com**
 * Click on Instances in [RDS console]{https://us-west-2.console.aws.amazon.com/rds/home}
 * The status of your PostgreSQL engine should be **creating**
 * Please wait a few minutes for the status to change to **available**
-* Go to the [EC2 console]{https://us-west-2.console.aws.amazon.com/ec2/v2/home}
+* Go to the [EC2 console](https://us-west-2.console.aws.amazon.com/ec2/v2/home)
 * On the **left side menu**, click on **Security Groups**
 * Choose the Group name: **default**. Click on **Actions** and choose **Edit inbound rules**
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS7.PNG?raw=true)
@@ -119,7 +119,7 @@ Once you have entered those details correctly and given that you have adjusted t
 
 Try the above commands to ensure you are connected.
 
-Credits to [wolfier]{https://github.com/wolfier}
+Credits to [wolfier](https://github.com/wolfier)
 
 
 
