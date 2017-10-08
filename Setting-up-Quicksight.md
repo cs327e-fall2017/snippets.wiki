@@ -37,7 +37,7 @@ In the inbound tab, click on edit. Then click on **Add a new rule**.
 
 The IP depends on which region you picked.
 
-![test](http://imgur.com/RmUkTT4.jpg)
+![test](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS8.PNG?raw=true)
 
 ## Create an Analysis
 Click **New analysis** followed by **New data set** both on the top left corner. Then click on **RDS**
@@ -61,18 +61,6 @@ You should see something like this. Please wait for a few minutes while the grap
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS6.PNG?raw=true)
 
 Play around with the visualization by selecting your columns and type of graph.
-
-Then, choose Share on to the top right corner and then **Create dashboard**.
-
-![test](http://imgur.com/eNzKyBE.jpg)
-
-Name your dashboard as **xyz_lab3** replacing xyz with your team name. 
-
-![test](http://imgur.com/hQV5wI8.jpg)
-
-Cancel when you see the **Share Dashboard** prompt.
-
-![test](http://imgur.com/P9XZRTg.jpg)
 
 ## Share your Analyses
 
