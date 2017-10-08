@@ -56,13 +56,13 @@ Select **Directly query your data** and choose **Visualize**.
 
 ![test](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS5.PNG?raw=true)
 
-You should see something like this.
+You should see something like this. Please wait for a few minutes while the graph loads.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS6.PNG?raw=true)
 
 Play around with the visualization by selecting your columns and type of graph.
 
-Choose Share on to the top left corner and then Create dashboard.
+Then, choose Share on to the top right corner and then **Create dashboard**.
 
 ![test](http://imgur.com/eNzKyBE.jpg)
 
