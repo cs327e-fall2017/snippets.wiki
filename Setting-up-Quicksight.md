@@ -40,7 +40,7 @@ The IP depends on which region you picked.
 ![test](http://imgur.com/RmUkTT4.jpg)
 
 ## Create an Analysis
-Click **New analysis** followed by **New data set** both on the top right corner. Then click on **RDS**
+Click **New analysis** followed by **New data set** both on the top left corner. Then click on **RDS**
 
 ![test](http://imgur.com/peaVl7K.jpg)
 
