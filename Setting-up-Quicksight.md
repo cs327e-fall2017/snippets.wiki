@@ -33,9 +33,61 @@ Go to your [security group](https://us-west-2.console.aws.amazon.com/ec2/v2/home
 
 In the inbound tab, click on edit. Then click on **Add a new rule**.
 
-![test](http://imgur.com/WqMNY9R.jpg)
+![test](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS2.PNG?raw=true)
 
 The IP depends on which region you picked.
 
 ![test](http://imgur.com/RmUkTT4.jpg)
+
+## Create an Analysis
+Click **New analysis** followed by **New data set** both on the top right corner. Then click on **RDS**
+
+![test](http://imgur.com/peaVl7K.jpg)
+
+Validate the connection and **create data source**. 
+
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS3.PNG?raw=true)
+
+Choose one of the tables to analyze.
+
+![test](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS4.PNG?raw=true)
+
+Select **Directly query your data** and choose **Visualize**.
+
+![test](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS5.PNG?raw=true)
+
+You should see something like this.
+
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS6.PNG?raw=true)
+
+Play around with the visualization by selecting your columns and type of graph.
+
+Choose Share on to the top left corner and then Create dashboard.
+
+![test](http://imgur.com/eNzKyBE.jpg)
+
+Name your dashboard as **xyz_lab3** replacing xyz with your team name. 
+
+![test](http://imgur.com/hQV5wI8.jpg)
+
+Cancel when you see the **Share Dashboard** prompt.
+
+![test](http://imgur.com/P9XZRTg.jpg)
+
+## Share your Analyses
+
+Click on the user portrait on the top right and select **Manage QuickSight**.
+
+![test](http://imgur.com/VEJdQOp.jpg)
+
+You should see this interface.
+
+![test](http://imgur.com/1unxlXX.jpg)
+
+Choose **Manage Users** on the left and invite the following users. Type in the email IDs, and click on **+**.
+
+![test](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS7.PNG?raw=true)
+
+Finish by clicking **Invite**.
+
 
