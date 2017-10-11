@@ -74,7 +74,7 @@ You should see this interface.
 
 Click on **invite users** and then type in the IAM user name - might be admin or Admin for you. Type in your email ID, and click invite.
 
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS6.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS9.PNG?raw=true)
 
 
 
