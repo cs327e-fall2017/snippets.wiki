@@ -72,10 +72,10 @@ You should see this interface.
 
 ![test](http://imgur.com/1unxlXX.jpg)
 
-Choose **Manage Users** on the left and invite the following users. Type in the email IDs, and click on **+**.
+Click on **invite users** and then type in the IAM user name - might be admin or Admin for you. Type in your email ID, and click invite.
 
-![test](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS7.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS6.PNG?raw=true)
 
-Finish by clicking **Invite**.
+
 
 
