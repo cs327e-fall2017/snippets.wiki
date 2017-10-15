@@ -10,7 +10,7 @@ Make sure to select **Standard Edition** before you continue.
 
 ![test](http://imgur.com/SHTYNXP.jpg)
 
-Input your team name in **QuickSight account name**. If your team name has an underscore character in its name, use a dash "-" instead of an underscore "_" character. Also, note that QuickSight account names must be globally unique. Therefore, you and your partner won't be able to both sign up with the same account name. One of you will should add a short suffix to the name to make it unique. 
+Input your team name in **QuickSight account name**. If your team name has an underscore character in its name, use a dash "-" instead of an underscore "_" character. Also, note that QuickSight account names must be globally unique. Therefore, you and your partner won't be able to both sign up with the same account name. One of you should add a short suffix to the name to make it unique. 
 
 Choose whichever region your RDS instance is in for the **QuickSight capacity region**.
 
