@@ -76,7 +76,7 @@ Click on **invite users** and then type in the IAM admin username - should be ad
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/invite_users_to_this_account.JPG?raw=true)
 
-Go back to the Analysis and click on **share** from the top right hand-side and then select **create dashboard**.
+Go back to the Analysis and click on **share** from the top right hand-side and then select **Create Dashboard**. Enter a name for your Dashboard and click **Create dashboard**. You should then see a Share Dashboard window:
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/create_dashboard.JPG?raw=true)
 
