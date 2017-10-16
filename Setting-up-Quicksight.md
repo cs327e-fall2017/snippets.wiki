@@ -68,14 +68,21 @@ Click on the user portrait on the top right and select **Manage QuickSight**.
 
 ![test](http://imgur.com/VEJdQOp.jpg)
 
-You should see this interface.
+You should see this screen.
 
 ![test](http://imgur.com/1unxlXX.jpg)
 
-Click on **invite users** and then type in the IAM user name - might be admin or Admin for you. Type in your email address, and click invite.
+Click on **invite users** and then type in the IAM admin username - should be admin. Type in your email address, and click invite.
 
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/QS9.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/invite_users_to_this_account.JPG?raw=true)
 
+Go back to the Analysis and click on **share** from the top right hand-side and then select **create dashboard**.
 
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/create_dashboard.JPG?raw=true)
 
+Enter admin or your email address in the text box.
+
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/share_dashboard.JPG?raw=true)
+
+Click **Share**
 
