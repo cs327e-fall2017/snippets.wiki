@@ -13,4 +13,4 @@ You will need to configure the cli and Spark logging setting just like before:
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR23.png?raw=true)
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR24.png?raw=true)
 
-* Now you can do your work on the cluster. Remember to **terminate ** your cluster once you are done.  
+* Now you can do your work on the cluster. Remember to **terminate** your cluster once you are done.  
