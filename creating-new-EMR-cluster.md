@@ -2,13 +2,13 @@
 Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amazon Elastic Compute Cloud (EC2) and Amazon Simple Storage Service (S3). The elastic in EMR's name refers to its dynamic resizing ability, which allows it to ramp up or reduce resource use depending on the demand at any given time.
 
 # Create a key pair
-* Log in to [AWS console](console.aws.amazon.com). Under **services**, click on **EC2**
+* Log in to [AWS console](https://console.aws.amazon.com). Under **services**, click on **EC2**
 * On left menu bar, under **Network and Security**, click on **Key Pairs**
 * Click on **Create Key Pair**. A popup will appear, enter any Key pair name and click create.
 * The key file(.pem) will be created and will automatically be downloaded on your laptop. **Save this carefully**
 
 # Steps to create an EMR cluster on AWS
-* Log in to [AWS console](console.aws.amazon.com). Under **services**, click on **EMR**
+* Log in to [AWS console](https://console.aws.amazon.com). Under **services**, click on **EMR**
 * Click on **Create cluster**, and then click on **Go to Advanced options**
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR1.png?raw=true)
 * Choose only Hadoop and Spark from the options, as shown above and click **next**
