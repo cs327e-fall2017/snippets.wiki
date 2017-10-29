@@ -44,7 +44,7 @@ Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amaz
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR10.png?raw=true)
 
 * Go to the security groups for the master node. Add an inbound rule to the EMR master security group to allow incoming SSH traffic from my IP. 
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR11.png?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR11.PNG?raw=true)
 
 
 
