@@ -55,5 +55,5 @@ Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amaz
 * Navigate to [EMR](https://us-west-2.console.aws.amazon.com/elasticmapreduce) console page. Click on your cluster name.
 * Note down the **Master public DNS** from your EMR cluster management page. 
 * Rest of the instructions will be present if you click on **SSH** next to the **Master public DNS**
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR11.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR12.PNG?raw=true)
 
