@@ -1,14 +1,5 @@
 # Transfer your script onto the master node using SCP
-## Windows users
-* Download WinSCP Installation package from this [Link](https://winscp.net/eng/download.php)
-* Launch WinSCP.exe
-* Enter the master node's public DNS under hostname. Click on **Advanced**.
-* Under SSH, Click on **Authentication**. Upload the ppk key file and click on OK.
-* Click on **Login** and then enter **hadoop** as the username.
-* Drag and drop your python script onto the master node
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR16.PNG?raw=true)
-
-## MAC/Linux users
+* Open your terminal
 * If you wish to transfer the movielens_ratings.py file, navigate to the directory where this script is present
 * `scp -i kartik_emr.pem movielens_ratings.py hadoop@ec2-34-230-60-218.compute-1.amazonaws.com:/home/hadoop`
 
