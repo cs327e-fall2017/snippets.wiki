@@ -1,3 +1,12 @@
-* Install cygwin setup.exe file from [here](https://cygwin.com/install.html)
-* Follow the instructions very carefully in this [page](https://www.howtogeek.com/howto/41560/how-to-get-ssh-command-line-access-to-windows-7-using-cygwin/) to install cygwin with SSH and SSL packages 
-* The directories in the cygwin terminal are mapped in `C:\cygwin64` . Paste your python file in `C:\cygwin64\home\<user>`
+* Download the Cygwin setup.exe file from [here](https://cygwin.com/install.html)
+* Follow the screenshots below to install cygwin with the open-ssh package.  
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin1.JPG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin2.JPG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin3.JPG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin4.JPG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin5.JPG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin6.JPG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin7.JPG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin8.JPG?raw=true)
+* Open the cygwin shell and run "ssh -v" and "scp -v". You should get this output:
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin9.JPG?raw=true)
