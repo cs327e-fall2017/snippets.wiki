@@ -25,7 +25,7 @@
 
 
 * Configure AWS CLI using your AWS access key ID and Secret Access key. [@Sean, fill your instructions here]
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
 
 
 * Set logging options for Spark by running the command: 
