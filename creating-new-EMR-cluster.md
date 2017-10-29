@@ -10,16 +10,22 @@ Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amaz
 # Steps to create an EMR cluster on AWS
 * Log in to [AWS console](https://console.aws.amazon.com). Under **services**, click on **EMR**
 * Click on **Create cluster**, and then click on **Go to Advanced options**
+
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR1.png?raw=true)
 * Choose only Hadoop and Spark from the options, as shown above and click **next**
+
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR2.png?raw=true)
 * Choose **1** master, **0** core and **0** task nodes, as shown above and click **next**
+
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR3.png?raw=true) 
 * **Uncheck** Termination protection. Scroll down.
+
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR4.png?raw=true) 
 * Expand the **Bootstrap Actions** section. Select **Custom action** from drop-down and click **Configure and add** to add a bootstrap action. A pop up window will open.
+
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR5.png?raw=true) 
 * Set the **Script location** to: s3://cs327e-fall2017-final-project/setup.sh . Leave the **Optional arguments** field empty. Click **Add**
+
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR6.png?raw=true)
 * Now click **next**
 
