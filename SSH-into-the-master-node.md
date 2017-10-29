@@ -14,7 +14,7 @@
 
 ## After Connecting to the cluster
 * Once you've followed rest of the instructions, you should be in the AWS Client Line Interface(CLI) :
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR14.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR14.png?raw=true)
 
 * Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
 
@@ -22,7 +22,7 @@
 
 * Choose **Admin**, and then choose the Security Credentials tab.
 
-* Expand the Access Keys section and do any of the following:
+* Expand the Access Keys section
 
 * To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
 
