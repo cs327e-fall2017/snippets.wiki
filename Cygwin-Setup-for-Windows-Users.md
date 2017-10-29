@@ -8,5 +8,5 @@
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin6.JPG?raw=true)
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin7.JPG?raw=true)
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin8.JPG?raw=true)
-* Open the cygwin shell and run "ssh -v" and "scp -v". You should get this output:
+* Open the cygwin shell and run "ssh -v" and "scp -v". You should get this output if the install was successful:
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/cygwin9.JPG?raw=true)
