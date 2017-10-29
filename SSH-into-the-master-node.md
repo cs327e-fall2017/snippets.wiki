@@ -16,8 +16,17 @@
 * Once you've followed rest of the instructions, you should be in the AWS Client Line Interface(CLI) :
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR14.PNG?raw=true)
 
+## Creating access keys for IAM account
+* Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
 
-* Configure AWS CLI using your AWS access key ID and Secret Access key. [@Sean, fill your instructions here]
+* In the navigation pane, choose Users.
+
+* Choose **Admin**, and then choose the Security Credentials tab.
+
+* Expand the Access Keys section and do any of the following:
+
+** To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
+** Configure AWS CLI using your AWS access key ID and Secret Access key.
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
 
 
