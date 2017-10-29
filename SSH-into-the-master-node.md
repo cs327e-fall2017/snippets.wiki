@@ -1,4 +1,3 @@
-# SSH into the master node
 ## For MAC/Linux users
 * Open your terminal
 * We need to set the permissions of the key file you downloaded in the first step. Copy that .pem file to your current working directory and type the following
