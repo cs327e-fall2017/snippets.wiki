@@ -35,7 +35,6 @@
 * Set the RDS connection properties to your IMDB database: 
 `$ nano config`. Add the username, password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save and exit the file.  
 
-* Now that you have completed the set up, you can run your Spark program by following the steps in this [guide] (https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
+* Now that you have completed EMR configuration, you can run the Spark job by following the steps in this [guide](https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
 
-* To disconnect from the master node, type `$ exit`
 
