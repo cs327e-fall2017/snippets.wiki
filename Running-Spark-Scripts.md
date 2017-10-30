@@ -5,7 +5,7 @@
 * Transfer the movielens_ratings.py file to the EMR master node using the command: `scp -i kartik_emr.pem movielens_ratings.py hadoop@ec2-34-230-60-218.compute-1.amazonaws.com:/home/hadoop`, where `ec2-34-230-60-218.compute-1.amazonaws.com` is the Master public DNS endpoint of your EMR cluster. 
 
 # Running the script 
-* Go back to the ssh session(or start a new SSH session) and run the **ls** command to see your script
+* Go back to the ssh session (or start a new SSH session) and run the **ls** command to see your script
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR17.PNG?raw=true)
 
 * Run your spark job using the following command:
