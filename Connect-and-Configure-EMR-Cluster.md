@@ -7,8 +7,8 @@
 
 `$ chmod 400 <key name>.pem` 
 * Fill the key name with your key file name.
-* Navigate to [EMR](https://us-west-2.console.aws.amazon.com/elasticmapreduce) console page. Click on your cluster name.
-* Note down the **Master public DNS** from your EMR cluster management page. 
+* Navigate to the [EMR](https://us-west-2.console.aws.amazon.com/elasticmapreduce) console. Click on your cluster.
+* Make note of the **Master public DNS** from your EMR cluster management page. 
 * **SSH** to the master node using the command:
 `ssh -i kartik_emr.pem hadoop@ec2-34-230-60-218.compute-1.amazonaws.com` where `kartik_emr.pem` is the name of your .pem file and `ec2-34-230-60-218.compute-1.amazonaws.com` is the **Master public DNS** of your EMR cluster. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR12.PNG?raw=true)
