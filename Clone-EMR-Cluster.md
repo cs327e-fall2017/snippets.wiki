@@ -7,10 +7,6 @@
 * Then click **Create cluster**
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR22.png?raw=true)
 
-* Once your cluster has started, you can ssh to the master node the usual way. 
-You will need to configure the cli and Spark logging setting just like before: 
+* Once your cluster has started, follow this [guide] (https://github.com/cs327e-fall2017/snippets/wiki/Connect-and-Configure-EMR-Cluster) to connect to the master and configure the cluster. 
 
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR23.png?raw=true)
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR24.png?raw=true)
-
-* Now you can do your work on the cluster. Remember to **terminate** your cluster once you are done.  
+* Remember to **terminate** your cluster once you are done using it.  
