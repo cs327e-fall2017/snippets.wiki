@@ -1,7 +1,8 @@
-# Transfer your script onto the master node using SCP
-* Open your terminal
-* If you wish to transfer the movielens_ratings.py file, navigate to the directory where this script is present
-* `scp -i kartik_emr.pem movielens_ratings.py hadoop@ec2-34-230-60-218.compute-1.amazonaws.com:/home/hadoop`
+# Transfer your script onto the master node with SCP
+* Go to the EMR console and make note of the **Master public DNS endpoint** for your EMR cluster
+* Open a new terminal window
+* Navigate to the directory where the movielens_ratings.py script is present using the **cd** command
+* Transfer the movielens_ratings.py file to the EMR master node using the command: `scp -i kartik_emr.pem movielens_ratings.py hadoop@ec2-34-230-60-218.compute-1.amazonaws.com:/home/hadoop`, where ec2-34-230-60-218.compute-1.amazonaws.com is the Master public DNS endpoint for your EMR cluster. 
 
 # Running the script 
 * Go back to the ssh session(or start a new SSH session) and run the **ls** command to see your script
@@ -12,4 +13,4 @@
 
 * The job will run for a few minutes and should produce some output. 
 
-* Once you are done with your work, **terminate** your EMR cluster from the EMR console. If you forget to terminate it, you will get charged for the EMR resources even if they not in use. EMR is not covered by the free tier and a single node cluster costs $245 per month. Follow the steps mentioned in this [page](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-EMR-cluster)
+* Once you are done using the EMR cluster, always **terminate** your EMR cluster. If you forget to terminate it, you will get charged for the EMR resources even if they not in use. EMR is not covered by the free tier and a single node cluster costs $245 per month. Follow the steps mentioned in this [page](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-EMR-cluster)
