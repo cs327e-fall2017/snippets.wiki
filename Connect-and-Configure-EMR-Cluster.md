@@ -18,32 +18,24 @@
 
 ## Steps to Configure EMR
 * Once you've SSH in, set up the AWS command-line interface (cli) by following these steps:
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR14.png?raw=true)
-
 * Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
-
 * In the navigation pane, choose Users.
-
 * Choose **Admin**, and then choose the Security Credentials tab.
-
 * Expand the Access Keys section.
-
 * To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
 
 * Configure AWS CLI using your AWS access key ID and Secret Access key.
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
 
 
-* Set logging options for Spark by running the command: 
+* Set the logging options for Spark by running the command: 
 
 `$ sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
 
 * Set the RDS connection properties to your IMDB database: 
-`$ nano config`
+`$ nano config`. Add the username, password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save and exit the file.  
 
-Add the username, password, RDS endpoint to the config file and save the file. 
-
-* Now you are done with the setup and you can run your Spark program by following the steps in this [guide] (https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
+* Now that you have completed the set up, you can run your Spark program by following the steps in this [guide] (https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
 
 * To disconnect from the master node, type `$ exit`
 
