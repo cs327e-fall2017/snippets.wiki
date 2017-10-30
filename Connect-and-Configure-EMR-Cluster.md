@@ -1,8 +1,5 @@
-## For Windows users
-* Follow this instructions in this [guide](https://github.com/cs327e-fall2017/snippets/wiki/Cygwin-Setup-for-Windows-Users) to install cygwin
-
 ## Steps to SSH 
-* Open a terminal window
+* Open a terminal window (or a Cygwin shell if you are on Windows)
 * If this is the first time that you are using the key file, you must set the file permissions for this file. Copy the .pem file to your current working directory and type the following:
 
 `$ chmod 400 <key name>.pem` 
