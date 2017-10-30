@@ -13,4 +13,4 @@
 
 * The job will run for a few minutes and should produce some output. 
 
-* Once you are done using the EMR cluster, always **terminate** your EMR cluster. If you forget to terminate it, you will get charged for the EMR resources even if they not in use. EMR is not covered by the free tier and a single node cluster costs $245 per month. Follow the steps mentioned in this [page](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-EMR-cluster)
+* Once you are done using the EMR cluster, always **terminate** your EMR cluster. If you forget to terminate it, you will get charged for the EMR resources even if they not in use. EMR is not covered by the free tier and a single node cluster costs $245 per month. Follow the steps in this [guide](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-EMR-cluster) to terminate your cluster after use. 
