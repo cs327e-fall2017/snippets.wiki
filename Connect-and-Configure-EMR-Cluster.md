@@ -12,10 +12,12 @@
 * **SSH** to the master node using the command:
 `ssh -i kartik_emr.pem hadoop@ec2-34-230-60-218.compute-1.amazonaws.com` where `kartik_emr.pem` is the name of your .pem file and `ec2-34-230-60-218.compute-1.amazonaws.com` is the **Master public DNS** of your EMR cluster. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR12.PNG?raw=true)
-* The first time you connect, you will see a warning 
+* The first time you connect, you will see the warning message "The authenticity of host... can't be established... Are you sure you want to continue connecting (yes/no)?". Type yes. 
+* You will then be connected to the master node as shown below. 
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR13.PNG?raw=true)
 
 ## Steps to Configure EMR
-* Once you've SSH in, you need to set up the AWS command-line interface (cli) by following these steps:
+* Once you've SSH in, set up the AWS command-line interface (cli) by following these steps:
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR14.png?raw=true)
 
 * Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
@@ -39,7 +41,7 @@
 * Set the RDS connection properties to your IMDB database: 
 `$ nano config`
 
-Add the username, password, RDS endpoint to the config file and save it. 
+Add the username, password, RDS endpoint to the config file and save the file. 
 
 * Now you are done with the setup and you can run your Spark program by following the steps in this [guide] (https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
 
