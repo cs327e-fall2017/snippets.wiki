@@ -2,7 +2,7 @@ Welcome to the snippets wiki!
 
 Lab Project Guides:
 * [Create AWS Account with Education Credits](https://github.com/cs327e-fall2017/snippets/wiki/Create-AWS-Account-with-Education-Credits)
-* [Setting up LucidChart and Git](Setting up LucidChart Account and Git)
+* [Setting up LucidChart and Git](https://github.com/cs327e-fall2017/snippets/wiki/Setting-up-LucidChart-and-Git)
 * [Creating Stache Entry](https://github.com/cs327e-fall2017/snippets/wiki/Creating-Your-Stache-Entry)
 * [Postgres RDS Setup](https://github.com/cs327e-fall2017/snippets/wiki/Postgres-RDS-Setup)
 * [Setting up QuickSight](https://github.com/cs327e-fall2017/snippets/wiki/Setting-up-Quicksight)
