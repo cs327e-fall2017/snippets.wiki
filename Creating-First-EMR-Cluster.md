@@ -39,10 +39,16 @@ Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amaz
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR9.png?raw=true)
 * It'll take 5-10 minutes to setup your cluster. The status of your cluster will change from Starting to Bootstrapping. And then, when the cluster is created the status will change to **Waiting**.
 
-## Managing the security groups for the master and slave nodes
+## Update the security groups for the master and slave nodes
 * Go to the security groups section in your EC2 console.
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR10.png?raw=true)
 
 * Go to the security groups for the master node. Add an inbound rule to the EMR master security group to allow incoming SSH traffic from my IP. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR11.PNG?raw=true)
 
+## Update the security group for your Postgres RDS instance. Add an inbound rule to allow incoming TCP traffic from the EMR master and slave nodes. 
+* From the EMR console, click on your cluster to view the configuration details. 
+* In the **Security and access** section, make note of the security groups for the master and slave nodes. The security groups will start with a "sg-". 
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR%20security%20groups.PNG)
+* From the EC2 console, find the default security group and add two inbound rules to it: All TCP traffic coming from the EMR master node's security group and All TCP traffic coming from the EMR slave node's security group. Save these rules. 
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS%20security%20group%20settings.PNG)
