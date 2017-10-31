@@ -1,7 +1,16 @@
 # Introduction
 Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amazon Elastic Compute Cloud (EC2) and Amazon Simple Storage Service (S3). The elastic in EMR's name refers to its dynamic resizing ability, which allows it to ramp up or reduce resource use depending on the demand at any given time.
 
-# Create a key pair
+# Create Access Key
+The access key needed to read S3 files from Spark. 
+**  Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
+ In the navigation pane, choose Users.
+** Choose **Admin**, and then choose the Security Credentials tab.
+** Expand the Access Keys section.
+** To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
+
+# Create Key Pair
+The key pair is needed to connect via SSH to the EMR cluster. 
 * Log into the AWS Console and go to the **EC2** console. 
 * On left menu bar, under **Network and Security**, click on **Key Pairs**.
 * Click on **Create Key Pair**. A popup will appear, enter any Key pair name and click create.
