@@ -17,7 +17,7 @@
 
 ## Steps to Configure EMR
 * Once you've SSH'd in, set up the AWS command-line interface (cli) by following these steps:
-* Type `aws configure` to configure AWS CLI using your AWS access key ID and Secret Access key.
+* Type `aws configure` to configure AWS CLI using your AWS access key ID and secret access key. The default region should be set to us-east-1. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
 
 * Set the logging options for Spark by running the command: 
