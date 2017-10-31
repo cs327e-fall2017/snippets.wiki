@@ -20,10 +20,10 @@
 * Type `aws configure` to configure AWS CLI using your AWS access key ID and secret access key. The default region should be set to us-east-1. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
 
-* Set the logging options for Spark by running the command: 
+* Set the logging options for Spark by typing: 
 `sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
 
-* Set the RDS connection properties to your IMDB database: 
+* Edit the config file to set the RDS connection properties of your IMDB database: 
 `nano config`. Add the username, password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save and exit the file.  
 
 * Now that you have completed EMR configuration, you can run the Spark job by following the steps in this [guide](https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
