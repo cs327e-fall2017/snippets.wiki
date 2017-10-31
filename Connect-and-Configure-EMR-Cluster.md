@@ -17,20 +17,10 @@
 
 ## Steps to Configure EMR
 * Once you've SSH'd in, set up the AWS command-line interface (cli) by following these steps:
-* Configure AWS CLI using your AWS access key ID and Secret Access key.
+* Type 'aws configure' to configure AWS CLI using your AWS access key ID and Secret Access key.
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
-* If this is the first time you connect to an EMR cluster, you'll need to first generate your access keys by following these steps: 
-**  Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
- In the navigation pane, choose Users.
-** Choose **Admin**, and then choose the Security Credentials tab.
-** Expand the Access Keys section.
-** To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
-
-
-
 
 * Set the logging options for Spark by running the command: 
-
 `$ sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
 
 * Set the RDS connection properties to your IMDB database: 
