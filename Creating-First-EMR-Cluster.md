@@ -2,7 +2,7 @@
 Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amazon Elastic Compute Cloud (EC2) and Amazon Simple Storage Service (S3). The elastic in EMR's name refers to its dynamic resizing ability, which allows it to ramp up or reduce resource use depending on the demand at any given time.
 
 # Create Access Key
-The access key needed to read S3 files from Spark. 
+The access key is needed to read S3 files from Spark. 
 * Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
  In the navigation pane, choose Users.
 * Choose **Admin**, and then choose the Security Credentials tab.
