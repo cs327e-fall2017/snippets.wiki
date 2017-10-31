@@ -2,7 +2,9 @@
 * Go to the EMR console and make note of the **Master public DNS endpoint** for your EMR cluster
 * Open a new terminal window
 * Navigate to the directory where the movielens_ratings.py script is present using the **cd** command
-* Transfer the movielens_ratings.py file to the EMR master node using the command: `scp -i kartik_emr.pem movielens_ratings.py hadoop@ec2-34-230-60-218.compute-1.amazonaws.com:/home/hadoop`, where `ec2-34-230-60-218.compute-1.amazonaws.com` is the Master public DNS endpoint of your EMR cluster. 
+* Transfer the movielens_ratings.py file to the EMR master node by typing the command: 
+
+`scp -i kartik_emr.pem movielens_ratings.py hadoop@ec2-34-230-60-218.compute-1.amazonaws.com:/home/hadoop`, where `kartik_emr.pem` is the name of your pem file and `ec2-34-230-60-218.compute-1.amazonaws.com` is the Master public DNS endpoint of your EMR cluster. 
 
 # Running the script 
 * Go back to the ssh session (or start a new SSH session) and run the **ls** command to see your script
