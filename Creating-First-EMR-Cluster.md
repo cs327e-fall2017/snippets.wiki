@@ -3,11 +3,11 @@ Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amaz
 
 # Create Access Key
 The access key needed to read S3 files from Spark. 
-**  Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
+* Sign in to the AWS Management Console and open the IAM [console](https://console.aws.amazon.com/iam/)
  In the navigation pane, choose Users.
-** Choose **Admin**, and then choose the Security Credentials tab.
-** Expand the Access Keys section.
-** To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
+* Choose **Admin**, and then choose the Security Credentials tab.
+* Expand the Access Keys section.
+* To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
 
 # Create Key Pair
 The key pair is needed to connect via SSH to the EMR cluster. 
