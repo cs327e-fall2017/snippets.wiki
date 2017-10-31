@@ -24,7 +24,7 @@ The key pair is needed to connect via SSH to the EMR cluster.
 * Choose only Hadoop and Spark from the options, as shown above and click **next**
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR2.png?raw=true)
-* For the EC2 subnet, choose us-east-1a if you are working in Virginia. Do not choose **us-east-1f** since this availability zone doesn't have the m3.xlarge instance type. 
+* For the EC2 subnet, choose **us-east-1a** if you are working in Virginia. Do not choose **us-east-1f** since this availability zone doesn't have the m3.xlarge instance type. 
 * Choose **1** master, **0** core and **0** task nodes, as shown above and click **next**
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR3.png?raw=true) 
