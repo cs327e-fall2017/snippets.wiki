@@ -1,7 +1,7 @@
-* From EMR console, select your terminated cluster and click Clone.
+* From EMR console, select your terminated cluster and click ***Clone***.
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR20.png?raw=true)
 
-* Choose **Yes** and click Clone.
+* Choose **Yes** and click ***Clone***.
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR21.png?raw=true)
 
 * Then click **Create cluster**
