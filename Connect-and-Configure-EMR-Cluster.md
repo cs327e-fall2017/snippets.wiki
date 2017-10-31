@@ -21,10 +21,10 @@
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
 
 * Set the logging options for Spark by running the command: 
-`$ sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
+`sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
 
 * Set the RDS connection properties to your IMDB database: 
-`$ nano config`. Add the username, password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save and exit the file.  
+`nano config`. Add the username, password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save and exit the file.  
 
 * Now that you have completed EMR configuration, you can run the Spark job by following the steps in this [guide](https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
 
