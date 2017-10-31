@@ -9,7 +9,7 @@
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR17.PNG?raw=true)
 
 * Run the Spark job using the following command:
-`$ spark-submit --master local[*] movielens_ratings.py`, where `movielens_ratings.py` is the name of the PySpark script. 
+`spark-submit --master local[*] movielens_ratings.py`, where `movielens_ratings.py` is the name of the PySpark script. 
 
 * The job will run for a few minutes and should produce some output. 
 
