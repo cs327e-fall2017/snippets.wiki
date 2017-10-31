@@ -2,7 +2,7 @@
 * Open a terminal window (or a Cygwin shell if you are on Windows)
 * If this is the first time that you are using the key file, you must set the file permissions for this file. Copy the .pem file to your current working directory and type the following:
 
-`$ chmod 400 <key name>.pem` 
+`chmod 400 <key name>.pem` 
 * Fill the key name with your key file name.
 * Navigate to the [EMR](https://us-west-2.console.aws.amazon.com/elasticmapreduce) console. Click on your cluster.
 * Make note of the **Master public DNS** from your EMR cluster management page. 
