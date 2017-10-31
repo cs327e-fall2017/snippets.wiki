@@ -25,7 +25,7 @@ The key pair is needed to connect via SSH to the EMR cluster.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR2.png?raw=true)
 * For the EC2 subnet, choose **us-east-1a** if you are working in Virginia. Do not choose **us-east-1f** since this availability zone doesn't have the m3.xlarge instance type. 
-* Choose **1** master, **0** core and **0** task nodes, as shown above and click **next**
+* Choose **1** master, **0** core and **0** task nodes, as shown above and click **Next**. 
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR3.png?raw=true) 
 * **Uncheck** Termination protection. Scroll down.
@@ -34,10 +34,10 @@ The key pair is needed to connect via SSH to the EMR cluster.
 * Expand the **Bootstrap Actions** section. Select **Custom action** from drop-down and click **Configure and add** to add a bootstrap action. A pop up window will open.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR5.png?raw=true) 
-* Set the **Script location** to: s3://cs327e-fall2017-final-project/setup.sh . Leave the **Optional arguments** field empty. Click **Add**
+* Set the **Script location** to: s3://cs327e-fall2017-final-project/setup.sh . Leave the **Optional arguments** field empty. Click **Add**.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR6.png?raw=true)
-* Now click **next**
+* Now click **Next**.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR7.png?raw=true)
 * Be sure to select a valid EC2 key pair.
