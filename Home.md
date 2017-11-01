@@ -5,7 +5,7 @@ Lab Project Guides:
 * [Setting up LucidChart and Git](https://github.com/cs327e-fall2017/snippets/wiki/Setting-up-LucidChart-and-Git)
 * [Creating Stache Entry](https://github.com/cs327e-fall2017/snippets/wiki/Creating-Your-Stache-Entry)
 * [Postgres RDS Setup](https://github.com/cs327e-fall2017/snippets/wiki/Postgres-RDS-Setup)
-* [Setting up QuickSight](https://github.com/cs327e-fall2017/snippets/wiki/Setting-up-Quicksight)
+* [Setting up QuickSight](https://github.com/cs327e-fall2017/snippets/wiki/Setting-up-QuickSight)
 
 Final Project Guides:
 * [Cygwin Install for Windows Users](https://github.com/cs327e-fall2017/snippets/wiki/Cygwin-Setup-for-Windows-Users)
