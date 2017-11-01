@@ -10,7 +10,7 @@ The access key is needed to read S3 files from Spark.
 * To create an access key, choose Create Access Key. Then choose Download Credentials to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
 
 # Create Key Pair
-The key pair is needed to connect via SSH to the EMR cluster. 
+The key pair is needed to connect via SSH to the EMR cluster. **Very important: you must create the Key Pair in the same region as your EMR cluster.**
 * Log into the AWS Console and go to the **EC2** console. 
 * On left menu bar, under **Network and Security**, click on **Key Pairs**.
 * Click on **Create Key Pair**. A popup will appear, enter any Key pair name and click create.
