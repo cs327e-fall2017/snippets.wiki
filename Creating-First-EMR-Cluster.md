@@ -24,8 +24,8 @@ The key pair is needed to connect via SSH to the EMR cluster. Note that key pair
 * Choose only Hadoop and Spark from the options, as shown above and click **next**
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR2.png?raw=true)
-* If you are working out of the Virginia region, choose **us-east-1a** from the EC2 subnet drop-down list. Do not choose **us-east-1f** since this availability zone doesn't have the *m3.xlarge* instance type. 
-* Choose **1** master, **0** core and **0** task nodes, as shown above. If you are working from Oregon, Ohio or any AWS region that is **not** Virginia, choose **m4.xlarge** for the instance type (instead of m3.xlarge) and increase the size of the EBS volume on the master node to 100G. 
+* If you are working out of the Virginia region, choose **us-east-1a** from the EC2 subnet drop-down list. Do not choose **us-east-1f** since this availability zone doesn't have the m3.xlarge instance type. 
+* Choose **1** master, **0** core and **0** task nodes, as shown above. If you are working from Oregon, Ohio or any AWS region that is **not** Virginia, choose **m4.xlarge** for the instance type (instead of m3.xlarge) and increase the size of the EBS volume of the master node to 100G. 
 * Click **Next**. 
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR3.png?raw=true) 
