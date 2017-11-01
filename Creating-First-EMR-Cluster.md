@@ -38,10 +38,10 @@ The key pair is needed to connect via SSH to the EMR cluster. Note that key pair
 * Set the **Script location** to: **s3://cs327e-fall2017-final-project/setup.sh**. Leave the **Optional arguments** field empty. Click **Add**.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR6.png?raw=true)
-* Now click **Next**.
+* Click **Next**.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR7.png?raw=true)
-* Be sure to select a valid EC2 key pair.
+* Be sure to select your key pair from the drop-down list.
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR8.png?raw=true)
 * The EC2 **security groups** should be set to the **Default** groups for master, core & task as shown above.
