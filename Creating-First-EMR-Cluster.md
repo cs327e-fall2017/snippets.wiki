@@ -1,5 +1,5 @@
 # Introduction
-Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amazon Elastic Compute Cloud (EC2) and Amazon Simple Storage Service (S3). The "elastic" in EMR's name refers to its dynamic resizing ability, which allows it to ramp up or reduce resource use depending on the demand at any given time. This guide takes you through the steps of creating your first EMR cluster. You should create the EMR cluster in the same AWS region as your existing Postgres RDS instance to avoid inter-region data transfer charges. 
+Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amazon Elastic Compute Cloud (EC2) and Amazon Simple Storage Service (S3). The "elastic" in EMR's name refers to its dynamic resizing ability, which allows it to ramp up or reduce resource use depending on the demand at any given time. This guide takes you through the steps of creating your first EMR cluster. To avoid data transfer charges, you should create the EMR cluster in the same AWS region as your existing Postgres RDS instance. 
 
 # Create Access Key
 The access key is needed to read S3 files from Spark. 
