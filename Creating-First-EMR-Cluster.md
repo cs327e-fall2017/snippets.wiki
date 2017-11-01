@@ -1,5 +1,5 @@
 # Introduction
-Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amazon Elastic Compute Cloud (EC2) and Amazon Simple Storage Service (S3). The "elastic" in EMR's name refers to its dynamic resizing ability, which allows it to ramp up or reduce resource use depending on the demand at any given time. This guide takes you through the steps of creating your first EMR cluster. To avoid data transfer charges, you should create the EMR cluster in the same AWS region as your existing Postgres RDS instance. 
+Amazon EMR processes big data across a Hadoop cluster of virtual servers on Amazon Elastic Compute Cloud (EC2) and Amazon Simple Storage Service (S3). The "elastic" in EMR's name refers to its dynamic resizing ability, which allows it to ramp up or reduce resource use depending on the demand at any given time. This guide takes you through the steps of creating your first EMR cluster. It is recommended that you create the EMR cluster in the same AWS region as your Postgres RDS to avoid the data transfer charges between AWS regions. 
 
 # Create Access Key
 The access key is needed to read S3 files from Spark. 
@@ -57,9 +57,11 @@ The key pair is needed to connect via SSH to the EMR cluster. Note that key pair
 * Go to the security groups for the master node. Add an inbound rule to the EMR master security group to allow incoming SSH traffic from my IP. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR11.PNG?raw=true)
 
-## Update the security group of your Postgres RDS instance to allow incoming TCP traffic from the EMR master and slave nodes. 
-* From the EMR console, click on your cluster to view the configuration details. 
-* In the **Security and access** section, make note of the security groups for the master and slave nodes. The security groups will start with a "sg-". 
+## Update Postgres RDS security group to allow inbound TCP traffic from the EMR master and slave nodes. 
+* From the EMR console, click on your cluster to view the configuration details. If your RDS and EMR are located in different regions, go to the last step. 
+* In the **Security and access** section, make note of the security groups for the master and slave nodes. The security groups will start with a **sg-**. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR%20security%20groups.PNG)
 * From the EC2 console, find the default security group (which is the security group that your RDS instance is in) and add two new inbound rules to it: All TCP traffic coming from the EMR master node's security group and All TCP traffic coming from the EMR slave node's security group. Save these rules. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS%20security%20group%20settings.PNG)
+* If your RDS and EMR are located in different regions, you won't be able to whitelist the subnets. You'll whitelist the public IP of your EMR master node instead. The public IP address is part of the EMR cluster's Master public DNS name. For example, the public IP of ec2-54-187-186-88.us-west-2.compute.amazonaws.com is 54.187.186.88. So, in this case, I would add a TCP inbound rule for 54.187.186.88 on port 5432 in my RDS security group. 
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/RDS%20security%20group%20for%20EMR%20master%20from%20external%20region.PNG)
