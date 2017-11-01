@@ -14,7 +14,7 @@ The key pair is needed to connect via SSH to the EMR cluster. Note that key pair
 * Log into the AWS Console and go to the **EC2** console. 
 * On left menu bar, under **Network and Security**, click on **Key Pairs**.
 * Click on **Create Key Pair**. A popup will appear, enter any Key pair name and click create.
-* The key file(.pem) will be created and will automatically be downloaded to your laptop. Copy this file to a safe location and make sure that it doesn't get deleted. **Do not add this file to your git repo**.  
+* The key file (.pem) will be created and will automatically be downloaded to your laptop. Copy this file to a safe location and make sure that it doesn't get deleted. **Do not add this file to your git repo**.  
 
 # Steps to create an EMR cluster on AWS
 * Log in to [AWS console](https://console.aws.amazon.com). Under **services**, click on **EMR**
