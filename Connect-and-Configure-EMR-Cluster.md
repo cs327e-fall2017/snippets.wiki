@@ -24,7 +24,7 @@
 `sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
 
 * Edit the config file to set the RDS connection properties of your IMDB database: 
-`nano config`. Add the username, password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save and exit the file.  
+`nano config`. Add the username, password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save the file and exit the editor.  
 
 * Now that you have completed EMR configuration, you can run the Spark job by following the steps in this [guide](https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
 
