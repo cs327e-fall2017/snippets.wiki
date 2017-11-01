@@ -8,9 +8,9 @@
 * Make note of the **Master public DNS** from your EMR cluster management page. 
 * **SSH** to the master node by typing the following:
 
-`ssh -i kartik_emr.pem hadoop@ec2-34-230-60-218.compute-1.amazonaws.com`, where `kartik_emr.pem` is the name of your .pem file and `ec2-34-230-60-218.compute-1.amazonaws.com` is the **Master public DNS** of your EMR cluster. 
+`ssh -i kartik_emr.pem hadoop@ec2-54-164-254-176.compute-1.amazonaws.com`, where `kartik_emr.pem` is the name of your .pem file and `ec2-54-164-254-176.compute-1.amazonaws.com` is the **Master public DNS** of your EMR cluster. 
 
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR12.PNG?raw=true)
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR%20master%20public%20DNS.PNG)
 * The first time you connect, you will see the warning message "The authenticity of host... can't be established... Are you sure you want to continue connecting (yes/no)?". Type **yes**. 
 * You will then be connected to the master node as shown below. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR13.PNG?raw=true)
