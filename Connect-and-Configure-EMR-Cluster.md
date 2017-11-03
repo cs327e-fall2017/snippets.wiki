@@ -13,8 +13,8 @@
 
 ## Steps to Configure EMR
 * Once you've SSH'd in, set up the AWS command-line interface (cli) by following these steps:
-* Type `aws configure` to configure AWS CLI using your AWS access key ID and secret access key. The default region should be set to us-east-1. 
-![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR15.png?raw=true)
+* Type `aws configure` to configure AWS CLI and enter your AWS access key ID and secret access key when prompted. The default region should be set to **us-east-1** even if you are running out of Ohio, Oregon, etc. 
+![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/aws_configure.PNG?raw=true)
 
 * Set the logging options for Spark by typing: 
 `sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
