@@ -8,11 +8,11 @@
 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR%20master%20public%20DNS.PNG)
 * The first time you connect, you will see the warning message "The authenticity of host... can't be established... Are you sure you want to continue connecting (yes/no)?". Type **yes**. 
-* You will then be connected to the master node as shown below. 
+* You will then be connected to the master node as shown below: 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/EMR13.PNG?raw=true)
 
 ## Steps to Configure EMR
-* Once you've SSH'd in, set the logging options for Spark by typing: 
+* Once connected to the master node over SSH, set the Spark logging options by typing: 
 `sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
 
 * Set the AWS command-line interface (cli) by following these steps:
