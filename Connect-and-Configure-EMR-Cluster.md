@@ -19,7 +19,7 @@
 * Type `aws configure` to configure AWS CLI and enter your AWS access key ID and secret access key when prompted. Those values are hidden in the screenshot for security reasons. The default region should be set to **us-east-1** even if your EMR is not in Virginia. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/aws_configure.PNG?raw=true)
 * Edit the **config** file in the local directory to set the RDS connection properties for your IMDB database: 
-`nano config`. Enter your RDS username (i.e. master), password, and endpoint to the config file. Use Ctrl-O and Ctrl-X to save the file and exit the editor.  
+`nano config`. Enter your RDS username (i.e. master), password, and endpoint in the appropriate fields of the config file. Use Ctrl-O and Ctrl-X to save the file and exit the nano editor.  
 
 * Now that the EMR configuration is done, you can run your Spark job by following the steps in this [guide](https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts).   
 
