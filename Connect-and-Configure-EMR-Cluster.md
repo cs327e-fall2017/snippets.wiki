@@ -1,6 +1,6 @@
 ## Steps to SSH 
 * Open a terminal window (or a Cygwin shell if you are on Windows)
-* If this is the first time that you are using the key file, you must set the file permissions for this file. Copy the .pem file to your current working directory and type the following:
+* If this your first time using the key file, you must set the file permissions for this file. Copy the .pem file to your current working directory and type the following:
 
 `chmod 400 <key name>.pem` 
 * Fill the key name with your key file name.
