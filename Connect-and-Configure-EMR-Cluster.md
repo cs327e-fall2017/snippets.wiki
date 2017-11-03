@@ -1,11 +1,7 @@
 ## Steps to SSH 
-* Open a terminal window (or a Cygwin shell if you are on Windows)
-* If this your first time using the key file, you must set the file permissions for this file. Copy the .pem file to your current working directory and type the following:
-
-`chmod 400 <key name>.pem` 
-* Fill the key name with your key file name.
 * Navigate to the [EMR](https://us-west-2.console.aws.amazon.com/elasticmapreduce) console. Click on your cluster.
 * Make note of the **Master public DNS** from your EMR cluster management page. 
+* Open a terminal window (or a Cygwin shell if you are on Windows)
 * **SSH** to the master node by typing the following:
 
 `ssh -i kartik_emr.pem hadoop@ec2-54-164-254-176.compute-1.amazonaws.com`, where `kartik_emr.pem` is the name of your .pem file and `ec2-54-164-254-176.compute-1.amazonaws.com` is the **Master public DNS** of your EMR cluster. 
