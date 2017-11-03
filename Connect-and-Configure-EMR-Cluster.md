@@ -16,9 +16,8 @@
 `sudo cp log4j.properties /etc/spark/conf.dist/log4j.properties`
 
 * Set the AWS command-line interface (cli) by following these steps:
-* Type `aws configure` to configure AWS CLI and enter your AWS access key ID and secret access key when prompted. The default region should be set to **us-east-1** even if you are running out of Ohio, Oregon, etc. 
+* Type `aws configure` to configure AWS CLI and enter your AWS access key ID and secret access key when prompted. The default region should be set to **us-east-1** even if your EMR is not in Virginia. 
 ![](https://github.com/cs327e-fall2017/snippets/blob/master/Images/aws_configure.PNG?raw=true)
-
 * Edit the **config** file in the local directory to set the RDS connection properties for your IMDB database: 
 `nano config`. Add in the username (i.e. master), password, and your RDS endpoint to the config file. Use Ctrl-O and Ctrl-X to save the file and exit the editor.  
 
