@@ -15,7 +15,7 @@ Final Project Guides:
 * [Running Spark Scripts](https://github.com/cs327e-fall2017/snippets/wiki/Running-Spark-Scripts)
 * [Terminating EMR Cluster](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-EMR-cluster)
 
-* Terminating Resources Guides:
+Terminating Resources Guides:
 * [Terminating EMR Cluster](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-EMR-cluster)
 * [Terminating RDS](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-RDS)
 * [Unsubscribing QuickSight](https://github.com/cs327e-fall2017/snippets/wiki/Unsubscribing-from-QuickSight)
