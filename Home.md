@@ -18,4 +18,4 @@ Final Project Guides:
 Terminating Resources Guides:
 * [Terminating EMR Cluster](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-EMR-cluster)
 * [Terminating RDS](https://github.com/cs327e-fall2017/snippets/wiki/Terminating-RDS)
-* [Unsubscribing QuickSight](https://github.com/cs327e-fall2017/snippets/wiki/Unsubscribing-from-QuickSight)
+* [Unsubscribing from QuickSight](https://github.com/cs327e-fall2017/snippets/wiki/Unsubscribing-from-QuickSight)
